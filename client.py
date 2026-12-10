@@ -4,7 +4,7 @@ socket_obj = socket.socket()
 socket_obj.connect(('127.0.0.1',5000))
 body = {"name":"nikhil",
         "age":22,
-        "password":"Ganesh@4321",
+        "pas":"Ganesh@4321",
         "email":"nikhilganeshvegi@gmail.com",
         "address":"india"}
 body_true = json.dumps(body).encode("utf-8")
